@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Local Background Remover
+
+A privacy-focused, in-browser background removal tool powered by WebAssembly. This application processes images entirely on your device, ensuring that your data never leaves your browser.
+
+## Features
+
+- **100% Client-Side Processing**: Powered by `@imgly/background-removal` and WebAssembly, no data is sent to external servers.
+- **Drag & Drop Interface**: Intuitive file upload with drag and drop support.
+- **Real-time Comparison**: Interactive slider to compare original and processed images side-by-side.
+- **Performance Optimized**: Built with Next.js 15 and React 19 for optimal performance.
+- **Modern UI**: Clean, dark-mode design with glassmorphism effects using Tailwind CSS v4.
+
+## Tech Stack
+
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Core Engine**: [@imgly/background-removal](https://github.com/imgly/background-removal-js)
+- **Icons**: [Lucide React](https://lucide.dev/)
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Ensure you have Node.js installed on your machine.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Clone the repository:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   ```bash
+   git clone https://github.com/yourusername/bg-remover.git
+   cd bg-remover
+   ```
 
-## Learn More
+2. Install dependencies:
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Run the development server:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+4. Open [http://localhost:3000](http://localhost:3000) with your browser to use the application.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Usage
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Upload**: Drag and drop an image (JPEG, PNG, WebP) onto the upload area.
+2. **Process**: The background removal process starts automatically.
+3. **Compare**: Use the slider to compare the original image with the background-removed version.
+4. **Download**: Click the download button to save your processed image as a PNG with transparency.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
